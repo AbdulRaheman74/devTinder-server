@@ -1,0 +1,48 @@
+# .gitignore for a Node.js server project
+
+# Dependency directories
+node_modules/
+
+# Environment files
+.env
+.env.*.local
+.env.local
+
+# Build output
+dist/
+build/
+out/
+.tmp/
+*.tsbuildinfo
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Coverage
+coverage/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE/editor configs
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Docker overrides and local configs
+docker-compose.override.yml
+
+# Runtime files
+pids/
+*.pid
+dump.rdb
+
+# Prisma (if used)
+.prisma/
